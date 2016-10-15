@@ -4,8 +4,6 @@ Cette page est une vue d'ensemble et un guide d'utilisation pour le **Combinateu
 
 ## Interface principale
 
-### Menus
-
 L'interface principale se compose d'une barre de menus et de trois grand champs. Le menu *Fichier* (<kbd>Alt</kbd>+<kbd>F</kbd>) contient les opérations de base permettant de manipuler les fichiers des projets. Ces opérations sont la création d'un nouveau projet (<kbd>Ctrl</kbd>+<kbd>N</kbd>) (écraser les modifications courantes), l'ouverture d'un projet (<kbd>Ctrl</kbd>+<kbd>O</kbd>) ou même des résultats (<kbd>Ctrl</kbd>+<kbd>R</kbd>) sauvegardés dans des fichiers, et la sauvegarde du projet courant (<kbd>Ctrl</kbd>+<kbd>S</kbd>).
 
 ![Interface principale - Menu Fichier](https://github.com/Hamza5/Plateforme-outils-SII/blob/master/pictures/Inetrface_principale_menu_fichier.jpg)
@@ -13,6 +11,8 @@ L'interface principale se compose d'une barre de menus et de trois grand champs.
 Le menu *Projet* contient les options qui serrent à ajouter, supprimer et modifier les éléments du projet courant.
 
 ![Interface principale - Projet](https://github.com/Hamza5/Plateforme-outils-SII/blob/master/pictures/Inetrface_principale_menu_projet.jpg)
+
+## Création du projet
 
 ### Titre et description
 
@@ -54,3 +54,22 @@ Chaque agent doit avoir un nom et un niveau de fiabilité qui représente le deg
 Par la suite, il faut au moins *Affecter une hypothèse* à cet agent. Un dialogue s'ouvre permettant de sélectionner l'hypothèse et sa masse pour cet agent.
 
 ![Interface principale - Affecter une masse](https://github.com/Hamza5/Plateforme-outils-SII/blob/master/pictures/affecter_masse.jpg)
+
+Après avoir ajouter tous les agents, il faut *Enregistrer* (<kbd>Ctrl</kbd>+<kbd>S</kbd>) le projet avant de lancer la résolution. Le programme demandera de ce faire même si vous aurez oublié.
+
+![Interface principale - Enregistrer](https://github.com/Hamza5/Plateforme-outils-SII/blob/master/pictures/Enregistrer.jpg)
+
+Le fichier sauvegardé prend obligatoirement l’extension `.dsti.xml`.
+
+## Résolution du problème
+
+Il est possible, après avoir *Ouvrir* (<kbd>Ctrl</kbd>+<kbd>O</kbd>) un fichier d'un projet, de lancer le programme de résolution pour trouver une solution pour le problème donné selon les paramètres spécifiés dans le projet. Pour ce faire, il faut utiliser l'action *Calculer* (<kbd>Ctrl</kbd>+<kbd>K</kbd>) à partir du menu *Projet*.
+
+![Dialogue d'attente](https://github.com/Hamza5/Plateforme-outils-SII/blob/master/pictures/Dialogue_attente.jpg
+)
+
+Une telle fenêtre devrait s'afficher pendant que le programme fait les calculs. Dès que le calcul se termine, cette fenêtre disparaîtra et une autre s'affichera pour présenter les résultats.
+
+![Dialogue des résultats](https://github.com/Hamza5/Plateforme-outils-SII/blob/master/pictures/Dialogue_resultats.jpg)
+
+En même temps, un fichier portant le même nom avec l'extension `.dsto.xml` sera créé dans le même répertoire contenant ces résultats.
